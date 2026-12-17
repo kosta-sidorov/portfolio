@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Ads Reader</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#0b0d10; --text:#e9ebee; --text-2:#a2aab4; --line:rgba(255,255,255,.09); --accent:#3ddc84; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--bg); color:var(--text); font-family:"Manrope",system-ui,sans-serif; font-size:16px; line-height:1.65; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:760px; margin:0 auto; padding:56px 16px 72px; }
+  h1 { font-size:32px; font-weight:700; margin-bottom:8px; }
+  h2 { font-size:19px; font-weight:700; margin:32px 0 8px; }
+  p, li { color:var(--text-2); }
+  p + p { margin-top:12px; }
+  ul { padding-left:20px; margin-top:8px; }
+  li + li { margin-top:6px; }
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .meta { color:var(--text-2); font-size:14px; margin-bottom:28px; }
+  nav { display:flex; gap:20px; flex-wrap:wrap; margin-bottom:40px; font-size:14px; }
+  footer { margin-top:48px; padding-top:20px; border-top:1px solid var(--line); font-size:14px; color:var(--text-2); }
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a href="./">Ads Reader</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></nav>
+<h1>Ads Reader</h1>
+<p class="meta">A personal, read-only reporting tool</p>
+<p>Ads Reader is a personal tool used by Kanstantsin Sidarovich to analyse reporting data from Google Ads and Google Analytics for the advertising accounts he manages.</p>
+<p>It runs on his own computer, using the official open-source Google Ads MCP server and Google Analytics MCP server. It reads data through the Google Ads API and the Google Analytics Data and Admin APIs.</p>
+<h2>What it does</h2>
+<ul>
+  <li>Reads campaign, keyword, search term, asset and conversion reports from Google Ads.</li>
+  <li>Reads website analytics reports from Google Analytics.</li>
+  <li>Does not create, change or delete anything in Google Ads or Google Analytics.</li>
+</ul>
+<h2>Who can use it</h2>
+<p>Ads Reader is not a public service. Only the developer signs in, with a Google account that already has access to the accounts being analysed.</p>
+<p>Read the <a href="privacy.html">Privacy Policy</a> and the <a href="terms.html">Terms of Use</a>.</p>
+<footer>Ads Reader is maintained by Kanstantsin Sidarovich. Contact: <a href="https://www.linkedin.com/in/kanstantsin-sidarovich">LinkedIn</a>.</footer>
+</div>
+</body>
+</html>

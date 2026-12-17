@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Costa Sidorov · User Acquisition Manager for subscription apps</title>
+<meta name="description" content="Costa Sidorov, User Acquisition Manager for subscription apps. Google App Campaigns, Apple Search Ads, Meta and TikTok, run to LTV-based bidding and cohort payback. 6 years, $10M+ combined ad spend.">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Costa Sidorov · User Acquisition Manager">
+<meta property="og:description" content="I buy users who pay back. Subscription apps, Google App Campaigns, Apple Search Ads, Meta and TikTok.">
+<meta property="og:url" content="https://kosta-sidorov.github.io/portfolio/ua.html">
+<meta property="og:image" content="https://kosta-sidorov.github.io/portfolio/costa-sidorov.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  /* Monochrome, matches CV v6. Radius rule: panels 14px, interactive full pill. */
+  :root {
+    --bg: #0a0b0d; --bg-2: #111317;
+    --surface: rgba(255,255,255,.035); --surface-2: rgba(255,255,255,.06);
+    --line: rgba(255,255,255,.09); --line-2: rgba(255,255,255,.17);
+    --text: #f2f3f5; --text-2: #a9b0b8; --text-3: #868d96; --hi: #f6f7f8;
+    --sans: "Manrope", system-ui, sans-serif; --mono: "JetBrains Mono", ui-monospace, monospace;
+    --ease: cubic-bezier(.16,1,.3,1); --r: 14px; --nav-h: 64px;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { background: var(--bg); color-scheme: dark; scroll-behavior: smooth; }
+  body { font-family: var(--sans); color: var(--text); background: var(--bg); font-size: 16px; line-height: 1.6;
+    -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+  body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    background: radial-gradient(600px 700px at 12% 0%, rgba(255,255,255,.07), transparent 60%),
+      radial-gradient(500px 600px at 90% 35%, rgba(255,255,255,.045), transparent 62%),
+      linear-gradient(180deg, var(--bg-2) 0%, var(--bg) 40%); }
+  a { color: inherit; text-decoration: none; }
+  img { display: block; }
+  .wrap { width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 32px; }
+  :target { scroll-margin-top: calc(var(--nav-h) + 16px); }
+
+  /* NAV */
+  .nav { position: sticky; top: 0; z-index: 40; height: var(--nav-h); border-bottom: 1px solid var(--line);
+    backdrop-filter: blur(14px) saturate(140%); -webkit-backdrop-filter: blur(14px) saturate(140%); background: rgba(10,11,13,.7); }
+  .nav .wrap { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .brand { font-weight: 800; letter-spacing: -.01em; font-size: 16px; }
+  .nav-r { display: flex; gap: 10px; align-items: center; }
+
+  /* BUTTONS */
+  .btn { display: inline-flex; align-items: center; white-space: nowrap; height: 42px; padding: 0 20px; border-radius: 999px;
+    font-weight: 700; font-size: 14px; transition: transform .25s var(--ease), background .25s var(--ease), border-color .25s var(--ease); }
+  .btn:active { transform: scale(.98); }
+  .btn-solid { background: var(--hi); color: #0b0c0e; }
+  .btn-solid:hover { background: #fff; transform: translateY(-1px); }
+  .btn-ghost { border: 1px solid var(--line-2); color: var(--text); background: var(--surface); }
+  .btn-ghost:hover { border-color: rgba(255,255,255,.34); transform: translateY(-1px); }
+  .ctas { display: flex; gap: 12px; flex-wrap: wrap; }
+
+  /* HERO */
+  .hero { padding: 72px 0 56px; }
+  .hero .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+  .who { display: flex; align-items: center; gap: 14px; margin-bottom: 26px; }
+  .who img { width: 52px; height: 52px; border-radius: 999px; object-fit: cover; border: 1px solid var(--line-2); }
+  .who b { display: block; font-size: 15px; font-weight: 700; color: var(--text); line-height: 1.3; }
+  .who span { display: block; font-size: 14px; color: var(--text-2); line-height: 1.4; }
+  .hero h1 { font-size: clamp(40px, 5.6vw, 76px); line-height: 1.02; letter-spacing: -.045em; font-weight: 800; color: var(--hi); }
+  .ln { display: block; overflow: hidden; padding-bottom: .16em; margin-bottom: -.12em; }
+  .ln > span { display: inline-block; }
+  .hero p { margin-top: 22px; font-size: 18px; color: var(--text-2); max-width: 44ch; }
+  .hero .ctas { margin-top: 30px; }
+
+  /* CHARTS: only values stated on LinkedIn, straight lines between them */
+  .chart { border: 1px solid var(--line); border-radius: var(--r); background: var(--surface); padding: 18px 20px 14px; }
+  .chart svg { width: 100%; height: auto; display: block; overflow: visible; }
+  .chart .cap { margin-top: 10px; font-size: 13.5px; color: var(--text-2); }
+  .viz { padding: 24px 24px 18px; }
+  .viz .t { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 14px; }
+  .viz .t b { font-size: 15px; font-weight: 700; color: var(--text); }
+  .viz .t span { font-family: var(--mono); font-size: 12.5px; color: var(--text-3); }
+  .ax { stroke: var(--line-2); stroke-width: 1; }
+  .be { stroke: var(--text-3); stroke-width: 1; stroke-dasharray: 3 4; }
+  .curve { fill: none; stroke: var(--hi); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+  .area { fill: url(#fade); }
+  .pt, .runner { fill: var(--hi); }
+  .lbl { fill: var(--text-2); font-family: var(--mono); font-size: 11.5px; }
+  .lbl-hi { fill: var(--hi); font-family: var(--mono); font-size: 12.5px; font-weight: 700; }
+  .bar { fill: rgba(255,255,255,.18); }
+  .bar.hi { fill: var(--hi); }
+
+  /* STRIP (top numbers) */
+  .strip { border-top: 1px solid var(--line-2); border-bottom: 1px solid var(--line); }
+  .strip .wrap { display: grid; grid-template-columns: repeat(4, 1fr); }
+  .s { padding: 22px 20px 22px 0; }
+  .s + .s { padding-left: 22px; border-left: 1px solid var(--line); }
+  .s .v { font-family: var(--mono); font-size: clamp(26px, 2.8vw, 38px); font-weight: 700; letter-spacing: -.04em; color: var(--hi); line-height: 1.1; }
+  .s .l { margin-top: 6px; font-size: 13.5px; color: var(--text-2); line-height: 1.45; }
+
+  /* EXPERIENCE: sticky panel + roles */
+  .exp { padding: 88px 0 40px; }
+  .exp > .wrap { display: grid; grid-template-columns: 340px 1fr; gap: 72px; align-items: start; }
+  .panel { position: sticky; top: calc(var(--nav-h) + 36px); }
+  .panel h2, .kit h2 { font-size: clamp(30px, 3.2vw, 44px); letter-spacing: -.035em; font-weight: 800; color: var(--hi); }
+  .p-now { margin-top: 30px; padding-top: 20px; border-top: 1px solid var(--line-2); min-height: 120px; }
+  .p-years { font-family: var(--mono); font-size: 32px; font-weight: 700; letter-spacing: -.05em; color: var(--hi); line-height: 1.05; white-space: nowrap; }
+  .p-budget { margin-top: 12px; font-size: 15px; color: var(--text-2); }
+  .p-budget b { font-family: var(--mono); color: var(--text); font-weight: 700; }
+  .p-index { list-style: none; margin-top: 26px; }
+  .p-index a { display: grid; grid-template-columns: 70px 1fr; gap: 10px; padding: 9px 0; border-top: 1px solid var(--line);
+    font-size: 14px; color: var(--text-3); transition: color .35s var(--ease); }
+  .p-index a:hover { color: var(--text); }
+  .p-index .yy { font-family: var(--mono); font-size: 12.5px; padding-top: 1px; white-space: nowrap; }
+  .p-index li.on a { color: var(--hi); }
+  .p-index .bar-i { display: block; height: 1px; margin-top: 7px; background: var(--hi); transform-origin: left; transform: scaleX(0); transition: transform .6s var(--ease); }
+  .p-index li.on .bar-i { transform: scaleX(1); }
+
+  .role { padding: 4px 0 80px; }
+  .role + .role { padding-top: 48px; border-top: 1px solid var(--line); }
+  .role h3 { font-size: clamp(24px, 2.4vw, 32px); letter-spacing: -.03em; font-weight: 800; color: var(--hi); line-height: 1.15; }
+  .role h3 .t2 { color: var(--text-2); font-weight: 600; font-size: .66em; letter-spacing: 0; }
+  .role .org { margin-top: 6px; font-size: 16px; font-weight: 700; color: var(--text); }
+  .role .dt { margin-top: 4px; font-family: var(--mono); font-size: 13px; color: var(--text-3); }
+  .role .co { margin-top: 12px; font-size: 15.5px; color: var(--text-2); max-width: 62ch; }
+  .kpis { margin-top: 24px; display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 12px; }
+  .k { border: 1px solid var(--line); border-radius: var(--r); background: var(--surface); padding: 16px 16px 14px; }
+  .k .v { font-family: var(--mono); font-size: 25px; font-weight: 700; letter-spacing: -.04em; color: var(--hi); white-space: nowrap; }
+  .k .l { margin-top: 4px; font-size: 13px; color: var(--text-2); line-height: 1.45; }
+  .role ul { list-style: none; max-width: 66ch; }
+  .role > ul { margin-top: 22px; }
+  .role li { position: relative; padding: 6px 0 6px 18px; color: var(--text-2); font-size: 15px; line-height: 1.6; }
+  .role li::before { content: ""; position: absolute; left: 2px; top: 16px; width: 5px; height: 5px; border-radius: 999px; background: var(--text-3); }
+  .role li b { color: var(--text); font-weight: 700; }
+  .role .chart { margin-top: 26px; max-width: 520px; }
+  .role .kpis + .tags { margin-top: 14px; }
+  .more { margin-top: 12px; }
+  .more summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 10px; padding: 8px 0;
+    font-size: 14px; font-weight: 700; color: var(--text); }
+  .more summary::-webkit-details-marker { display: none; }
+  .more summary::after { content: ""; width: 7px; height: 7px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor;
+    transform: translateY(-2px) rotate(45deg); transition: transform .3s var(--ease); }
+  .more[open] summary::after { transform: translateY(2px) rotate(-135deg); }
+  .more summary:hover { color: #fff; }
+
+  /* TOOLKIT & BACKGROUND */
+  .kit { padding: 88px 0 24px; border-top: 1px solid var(--line); }
+  .kit-grid { margin-top: 34px; display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 28px; }
+  .grp .k2 { font-size: 14px; font-weight: 700; color: var(--text); margin-bottom: 12px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag { font-family: var(--mono); font-size: 12px; color: var(--text-2); border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; background: var(--surface); }
+  .bg-grid { margin-top: 64px; padding-top: 28px; border-top: 1px solid var(--line-2); display: grid; grid-template-columns: 1.25fr 1.1fr .9fr; gap: 40px; }
+  .bg-grid h3 { font-size: 15px; font-weight: 700; color: var(--text-3); margin-bottom: 6px; }
+  .it { padding: 11px 0; border-bottom: 1px solid var(--line); }
+  .it:last-child { border-bottom: none; }
+  .it b { display: block; font-size: 15px; font-weight: 700; color: var(--text); line-height: 1.4; }
+  .it span { display: block; font-size: 14px; color: var(--text-2); }
+  .it i { display: block; font-style: normal; font-family: var(--mono); font-size: 12.5px; color: var(--text-3); margin-top: 2px; }
+  .lang { display: flex; justify-content: space-between; gap: 12px; }
+  .lang span { font-family: var(--mono); font-size: 13px; }
+
+  /* CONTACT */
+  .contact { padding: 88px 0 56px; border-top: 1px solid var(--line); }
+  .contact .head { display: grid; grid-template-columns: auto 1fr; gap: 30px; align-items: center; }
+  .contact .head img { width: 128px; height: 128px; border-radius: var(--r); object-fit: cover; border: 1px solid var(--line-2); }
+  .contact h2 { font-size: clamp(28px, 3.6vw, 48px); letter-spacing: -.04em; font-weight: 800; color: var(--hi); max-width: 20ch; line-height: 1.1; }
+  .contact .sub { margin-top: 12px; font-size: 17px; color: var(--text-2); }
+  .links { margin-top: 40px; display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); border-top: 1px solid var(--line-2); }
+  .links a { display: block; padding: 18px 18px 20px 0; transition: transform .3s var(--ease); }
+  .links a + a { padding-left: 18px; border-left: 1px solid var(--line); }
+  .links a span { display: block; font-size: 13px; color: var(--text-3); }
+  .links a b { display: block; margin-top: 4px; font-family: var(--mono); font-size: 15px; font-weight: 700; color: var(--text);
+    overflow: hidden; text-overflow: ellipsis; white-space: nowrap; transition: color .25s var(--ease); }
+  .links a:hover { transform: translateY(-2px); }
+  .links a:hover b { color: #fff; }
+  .foot { padding: 0 0 40px; font-size: 13px; color: var(--text-3); }
+
+  @media (max-width: 960px) {
+    .hero .wrap { grid-template-columns: 1fr; gap: 40px; }
+    .hero { padding: 40px 0 48px; }
+    .exp > .wrap { grid-template-columns: 1fr; gap: 28px; }
+    .panel { position: static; }
+    .p-now, .p-index { display: none; }
+    .kit-grid { grid-template-columns: 1fr 1fr; }
+    .bg-grid { grid-template-columns: 1fr; gap: 28px; }
+  }
+  @media (max-width: 767px) {
+    .wrap { padding: 0 18px; }
+    .strip .wrap { grid-template-columns: 1fr 1fr; }
+    .s:nth-child(3) { padding-left: 0; border-left: none; }
+    .s:nth-child(n+3) { border-top: 1px solid var(--line); }
+    .exp, .kit, .contact { padding-top: 64px; }
+    .kpis { gap: 8px; }
+    .k { padding: 12px 10px 10px; }
+    .k .v { font-size: 17px; }
+    .k .l { font-size: 12px; }
+    .viz { padding: 18px 14px 14px; }
+    .kit-grid { grid-template-columns: 1fr; gap: 24px; }
+    .contact .head { grid-template-columns: 1fr; gap: 20px; }
+    .contact .head img { width: 96px; height: 96px; }
+    .links { grid-template-columns: 1fr 1fr; }
+    .links a:nth-child(3) { padding-left: 0; border-left: none; }
+    .links a:nth-child(n+3) { border-top: 1px solid var(--line); }
+  }
+  @media (max-width: 520px) { .nav .btn-ghost { display: none; } .btn { height: 40px; padding: 0 16px; } }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition: none !important; animation: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#">Costa Sidorov</a>
+    <div class="nav-r">
+      <a class="btn btn-ghost" href="Costa_Sidorov_UA_Manager_v6.pdf" download>Download CV</a>
+      <a class="btn btn-solid" href="#contact">Contact</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="who fade">
+        <img src="costa-sidorov.jpg" width="52" height="52" alt="Costa Sidorov">
+        <div><b>Costa Sidorov</b><span>User Acquisition Manager. Remote, US and EU time zones.</span></div>
+      </div>
+      <h1><span class="ln"><span>I buy users</span></span><span class="ln"><span>who pay back.</span></span></h1>
+      <p class="fade">User acquisition for subscription apps. Google App Campaigns, Apple Search Ads, Meta and TikTok, run to cohort payback.</p>
+      <div class="ctas fade">
+        <a class="btn btn-solid" href="Costa_Sidorov_UA_Manager_v6.pdf" download>Download CV</a>
+        <a class="btn btn-ghost" href="#contact">Contact</a>
+      </div>
+    </div>
+    <figure class="chart viz fade">
+      <div class="t"><b>Ad spend I have run</b><span>2022 - now</span></div>
+      <svg viewBox="0 0 320 180" role="img" aria-label="Cumulative ad spend passed 1 million dollars in 2023 and reached over 10 million dollars by late 2026">
+        <defs><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".12"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient></defs>
+        <line class="ax" x1="30" y1="160" x2="300" y2="160"/>
+        <path class="area" d="M30,160 L82,152.6 L116.7,147.6 L134,145.1 L186,135.2 L238,125.3 L272.7,119.1 L290,32.5 L290,160 Z"/>
+        <path id="spend" class="curve" d="M30,160 L82,152.6 L116.7,147.6 L134,145.1 L186,135.2 L238,125.3 L272.7,119.1 L290,32.5"/>
+        <circle class="pt pop" cx="116.7" cy="147.6" r="3.5"/>
+        <circle class="pt pop" cx="290" cy="32.5" r="4.5"/>
+        <circle class="runner" r="5" cx="290" cy="32.5"/>
+        <text class="lbl-hi pop" x="112" y="134" text-anchor="middle">$1M+</text>
+        <text class="lbl-hi pop" x="280" y="30" text-anchor="end">$10M+</text>
+        <text class="lbl" x="30" y="178" text-anchor="middle">2022</text>
+        <text class="lbl" x="82" y="178" text-anchor="middle">2023</text>
+        <text class="lbl" x="134" y="178" text-anchor="middle">2024</text>
+        <text class="lbl" x="186" y="178" text-anchor="middle">2025</text>
+        <text class="lbl" x="238" y="178" text-anchor="middle">2026</text>
+        <text class="lbl" x="290" y="178" text-anchor="middle">now</text>
+      </svg>
+      <figcaption class="cap">Cumulative ad spend across the accounts I have run, estimated from monthly budgets per role.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="strip">
+  <div class="wrap">
+    <div class="s"><div class="v">$<span class="count" data-to="10">10</span>M+</div><div class="l">combined ad spend through my accounts, since 2022</div></div>
+    <div class="s"><div class="v"><span class="count" data-to="6">6</span> yrs</div><div class="l">in paid acquisition</div></div>
+    <div class="s"><div class="v">$<span class="count" data-to="2">2</span>M+</div><div class="l">combined monthly spend in current accounts</div></div>
+    <div class="s"><div class="v">~<span class="count" data-to="30">30</span>k</div><div class="l">installs a month at peak, AI Vision</div></div>
+  </div>
+</section>
+
+<section class="exp" id="experience">
+  <div class="wrap">
+    <aside class="panel">
+      <h2>Experience</h2>
+      <div class="p-now" aria-live="polite">
+        <div class="p-years" id="pYears">2026 - Now</div>
+        <div class="p-budget" id="pBudget"><b>$2M+</b> combined monthly spend</div>
+      </div>
+      <ol class="p-index">
+        <li class="on"><a href="#r1"><span class="yy">Now</span><span>Product Company (NDA)<i class="bar-i"></i></span></a></li>
+        <li><a href="#r2"><span class="yy">2024-26</span><span>Glite Tech<i class="bar-i"></i></span></a></li>
+        <li><a href="#r3"><span class="yy">2023-24</span><span>AI Vision<i class="bar-i"></i></span></a></li>
+        <li><a href="#r4"><span class="yy">2022-23</span><span>M2P Fintech<i class="bar-i"></i></span></a></li>
+        <li><a href="#r5"><span class="yy">2020-22</span><span>Freelance<i class="bar-i"></i></span></a></li>
+      </ol>
+    </aside>
+
+    <div class="roles">
+      <article class="role" id="r1" data-years="2026 - Now" data-budget="<b>$2M+</b> combined monthly spend">
+        <h3>User Acquisition Manager</h3>
+        <div class="org">Product Company (NDA)</div>
+        <div class="dt">Sep 2026 - Present, full-time, remote</div>
+        <div class="co">Paid user acquisition for a subscription-based consumer web product, 40+ funnels, worldwide, across ad accounts running $2M+ a month in combined spend.</div>
+        <div class="kpis">
+          <div class="k"><div class="v">$2M+</div><div class="l">combined monthly spend across ad accounts</div></div>
+          <div class="k"><div class="v">15</div><div class="l">Meta ad accounts run</div></div>
+          <div class="k"><div class="v">6</div><div class="l">channels: Meta, Google, Microsoft, TikTok, X, Quora</div></div>
+        </div>
+        <div class="tags"><span class="tag">Metabase</span><span class="tag">SQL</span><span class="tag">ML payback model</span><span class="tag">Python</span><span class="tag">AI agents</span><span class="tag">Airtable</span></div>
+        <ul>
+          <li><b>Payback-first budgeting</b>: decisions on predicted LTV and payback from an ML model, analysed directly in the company BI (Metabase / SQL) rather than on platform-reported conversions</li>
+          <li><b>Meta end to end across fifteen ad accounts</b>: campaign architecture, scaling and budget allocation, audience and exclusion strategy, geo expansion, creative testing and performance diagnostics</li>
+          <li><b>Google Ads at scale</b> (Search, Demand Gen, PMax evaluation) and Microsoft Ads, judged on real CPA from the company BI</li>
+          <li><b>Launched TikTok as a new acquisition channel from zero</b>: account setup, Smart+ campaigns, worldwide-English first and then localised rollout</li>
+        </ul>
+        <details class="more"><summary>More on this role</summary>
+          <ul>
+            <li>Built my own automation layer: Python scripts and MCP / AI-agent integrations that pull Meta, Google, TikTok and Metabase data, run scheduled account audits against rule sets, flag anomalies and generate reporting dashboards</li>
+            <li>Analysis in Metabase / SQL: cohort payback, predicted-LTV accuracy by country, platform-versus-BI discrepancy reconciliation, conversion signal and event match quality</li>
+            <li>Creative pipeline with the creative team: briefs, variation strategy based on who actually converts by age and gender, and a request-to-launch workflow in Airtable</li>
+            <li>Weekly performance reporting to the Head of Marketing and campaign reviews for the CEO</li>
+          </ul>
+        </details>
+      </article>
+
+      <article class="role" id="r2" data-years="2024 - 2026" data-budget="<b>$50-80k</b> a month, sole buyer">
+        <h3>Senior User Acquisition Manager <span class="t2">(Google - Meta)</span></h3>
+        <div class="org">Glite Tech</div>
+        <div class="dt">Nov 2024 - Aug 2026, contract, remote</div>
+        <div class="co">Sole buyer on a subscription learning app (iOS and web2app), $50-80k a month across Google Ads and Apple Search Ads.</div>
+        <div class="kpis">
+          <div class="k"><div class="v">4x</div><div class="l">web2app funnel, ~$6k to ~$28k a month</div></div>
+          <div class="k"><div class="v">$2.3-4.7</div><div class="l">CPI on iOS App Campaigns</div></div>
+          <div class="k"><div class="v">12+</div><div class="l">GEOs on iOS App Campaigns, from zero</div></div>
+        </div>
+        <ul>
+          <li>Ran <b>Apple Search Ads</b> as the core iOS channel (~$10-15k a month): brand, category, competitor and discovery campaigns, mining broad search terms into exact, with Custom Product Pages per keyword theme. Blended CPI $4-6, ~30% of all iOS installs</li>
+          <li><b>Scaled a web2app quiz funnel 4x</b>, from ~$6k to ~$28k a month, on non-brand Search and Performance Max localized across DE, PL, TR and more</li>
+          <li><b>Launched iOS App Campaigns from zero across 12+ GEOs</b> with the full event ladder (install → trial → paywall → purchase) at CPI $2.3-4.7 and cost per trial $6.5-14</li>
+        </ul>
+        <div class="chart">
+          <svg viewBox="0 0 320 170" role="img" aria-label="Monthly web2app spend grew from about 6 to about 28 thousand dollars">
+            <line class="ax" x1="20" y1="140" x2="300" y2="140"/>
+            <rect class="bar grow" x="70" y="114.3" width="56" height="25.7"/>
+            <rect class="bar hi grow" x="194" y="20" width="56" height="120"/>
+            <text class="lbl-hi" x="98" y="106" text-anchor="middle">~$6k</text>
+            <text class="lbl-hi" x="222" y="12" text-anchor="middle">~$28k</text>
+            <text class="lbl" x="98" y="158" text-anchor="middle">start</text>
+            <text class="lbl" x="222" y="158" text-anchor="middle">after scale-up</text>
+          </svg>
+          <div class="cap">Monthly web2app spend on non-brand Search and Performance Max.</div>
+        </div>
+        <details class="more"><summary>More on this role</summary>
+          <ul>
+            <li>Owned user acquisition end to end: channel mix, campaign strategy, bidding, budget allocation and cohort reporting, working directly with the creative team</li>
+            <li>Set target CPA from LTV per GEO at ~30-40% trial-to-paid, moving budget between ASA, App Campaigns and web2app by payback speed</li>
+            <li>Built the measurement layer in-house: Firebase events into Google Ads, Apple Ads Attribution API and SKAN, cohort tables in BI</li>
+          </ul>
+        </details>
+      </article>
+
+      <article class="role" id="r3" data-years="2023 - 2024" data-budget="four channels, iOS and Android">
+        <h3>User Acquisition Manager <span class="t2">(Google - Meta)</span></h3>
+        <div class="org">AI Vision</div>
+        <div class="dt">Dec 2023 - Sep 2024, full-time, remote</div>
+        <div class="co">Multi-channel paid user acquisition for an identification subscription app on iOS and Android.</div>
+        <div class="kpis">
+          <div class="k"><div class="v">~30k</div><div class="l">installs a month, blended CPI ~$2.5</div></div>
+          <div class="k"><div class="v">~38%</div><div class="l">trial to paid</div></div>
+          <div class="k"><div class="v">~D45</div><div class="l">cohort payback</div></div>
+        </div>
+        <ul>
+          <li>Owned <b>Google App Campaigns, Apple Search Ads, Meta and TikTok</b> app-install across both platforms</li>
+          <li>Ran the account to <b>cohort economics rather than install volume</b>: trial-to-paid ~38%, D7 ROAS ~0.5, D30 ROAS ~0.9, cohort payback around day 45</li>
+          <li><b>Led two junior buyers</b> through the scale-up: strategy, bidding and cohort analysis were mine; creative rotation, monitoring and routine reporting were theirs</li>
+        </ul>
+        <details class="more"><summary>More on this role</summary>
+          <ul>
+            <li>Scaled to ~30k installs per month at a blended CPI of ~$2.5 (iOS ~$4 / Android ~$1.5) while holding target CPA and D45 ROAS</li>
+            <li>Owned attribution and measurement in Singular alongside Firebase, kept event definitions identical across four channels and used cohort/LTV output as the input for budget allocation</li>
+            <li>Worked around iOS ATT/SKAN limits using in-app signal and aggregated cohort reads instead of campaign-level attribution</li>
+          </ul>
+        </details>
+      </article>
+
+      <article class="role" id="r4" data-years="2022 - 2023" data-budget="<b>~$50k</b> a month, four markets">
+        <h3>Junior User Acquisition Manager <span class="t2">(Google - Meta)</span></h3>
+        <div class="org">M2P Fintech</div>
+        <div class="dt">Jan 2022 - Oct 2023, contract, remote</div>
+        <div class="co">User acquisition for a fintech subscription product on a web2web funnel (name under NDA), ~$50k a month across Ukraine, Poland, Romania and the UK.</div>
+        <div class="kpis">
+          <div class="k"><div class="v">~45%</div><div class="l">trial to paid</div></div>
+          <div class="k"><div class="v">~$125</div><div class="l">LTV on a $49/month plan</div></div>
+          <div class="k"><div class="v">~$20</div><div class="l">CPA per trial</div></div>
+        </div>
+        <ul>
+          <li>Ran <b>Google Search, Performance Max and Demand Gen</b> plus Apple Search Ads across four markets</li>
+          <li>Owned the funnel economics: a $2 five-day trial converting into a $49/month subscription at ~45% trial-to-paid, ~$20 CPA per trial and ~$125 LTV</li>
+          <li><b>Flagged a hidden revenue leak</b>: bank declines in two markets cut trial-to-paid from 45% to ~25% while every ad metric looked healthy; affected geos were capped and decline rate went into weekly reporting</li>
+        </ul>
+        <div class="chart">
+          <svg viewBox="0 0 320 170" role="img" aria-label="Trial to paid dropped from 45 to about 25 percent in two markets because of bank declines">
+            <line class="ax" x1="20" y1="140" x2="300" y2="140"/>
+            <rect class="bar hi grow" x="70" y="20" width="56" height="120"/>
+            <rect class="bar grow" x="194" y="73.3" width="56" height="66.7"/>
+            <text class="lbl-hi" x="98" y="12" text-anchor="middle">45%</text>
+            <text class="lbl-hi" x="222" y="65" text-anchor="middle">~25%</text>
+            <text class="lbl" x="98" y="158" text-anchor="middle">normal</text>
+            <text class="lbl" x="222" y="158" text-anchor="middle">2 markets, declines</text>
+          </svg>
+          <div class="cap">Trial to paid in two markets hit by bank declines, while every ad metric looked healthy.</div>
+        </div>
+        <details class="more"><summary>More on this role</summary>
+          <ul>
+            <li>Helped implement click → trial → rebill tracking through server postbacks and offline conversion import; excluded view-through conversions from decision-making</li>
+            <li>Handled daily operations: budget and bid adjustments, audience management, search query analysis and ad updates, growing into owning assigned markets and running my own optimization tests</li>
+          </ul>
+        </details>
+      </article>
+
+      <article class="role" id="r5" data-years="2020 - 2022" data-budget="Meta Ads and Google Ads">
+        <h3>Media Buyer</h3>
+        <div class="org">Freelance</div>
+        <div class="dt">Sep 2020 - Jan 2022, self-employed, remote</div>
+        <div class="co">Paid acquisition for small businesses and online projects. Clients came through Instagram, personal network and online referrals.</div>
+        <ul>
+          <li>Launched and managed campaigns in <b>Meta Ads</b> (Facebook, Instagram) and <b>Google Ads</b></li>
+          <li>Built audiences: interests, custom audiences, lookalikes, retargeting</li>
+          <li>Tested creatives, copy and offers; briefed designers on new ad creatives</li>
+        </ul>
+        <details class="more"><summary>More on this role</summary>
+          <ul>
+            <li>Set up Meta Pixel, conversion events and Google Analytics tracking</li>
+            <li>Daily optimization of budgets, bids and placements; paused underperforming ads</li>
+            <li>Scaled winning campaigns toward the client's target cost per lead or purchase</li>
+            <li>Weekly client reports on spend, CPA and ROAS with next-step recommendations</li>
+          </ul>
+        </details>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="kit" id="toolkit">
+  <div class="wrap">
+    <h2>Toolkit</h2>
+    <div class="kit-grid">
+      <div class="grp">
+        <div class="k2">UA channels</div>
+        <div class="tags"><span class="tag">Google App Campaigns</span><span class="tag">Apple Search Ads</span><span class="tag">Meta Ads</span><span class="tag">TikTok Ads</span><span class="tag">Microsoft Ads</span><span class="tag">Demand Gen</span><span class="tag">Performance Max</span><span class="tag">Search</span><span class="tag">web2app</span><span class="tag">web2web</span></div>
+      </div>
+      <div class="grp">
+        <div class="k2">Attribution and analytics</div>
+        <div class="tags"><span class="tag">Singular</span><span class="tag">Firebase</span><span class="tag">Metabase / SQL</span><span class="tag">Apple Ads Attribution API</span><span class="tag">SKAdNetwork / ATT</span><span class="tag">Server postbacks</span><span class="tag">Offline conversion import</span><span class="tag">GA4</span></div>
+      </div>
+      <div class="grp">
+        <div class="k2">Growth and unit economics</div>
+        <div class="tags"><span class="tag">Target CPA from LTV per GEO</span><span class="tag">D7 / D30 ROAS</span><span class="tag">Cohort payback</span><span class="tag">Trial-to-paid</span><span class="tag">Subscription funnels</span><span class="tag">Cross-GEO allocation</span></div>
+      </div>
+      <div class="grp">
+        <div class="k2">Automation and process</div>
+        <div class="tags"><span class="tag">Python</span><span class="tag">MCP / AI agents</span><span class="tag">Scheduled audits</span><span class="tag">Anomaly flagging</span><span class="tag">Reporting dashboards</span><span class="tag">Creative briefs</span><span class="tag">A/B testing</span><span class="tag">Airtable</span></div>
+      </div>
+    </div>
+
+    <div class="bg-grid">
+      <div>
+        <h3>Education</h3>
+        <div class="it"><b>University of Mannheim</b><span>Business Administration (BWL)</span><i>2022 - 2025</i></div>
+        <div class="it"><b>Taras Shevchenko National University of Kyiv</b><span>Bachelor's degree, International Business, specialization International Finance</span><i>Sep 2017 - May 2022</i></div>
+      </div>
+      <div>
+        <h3>Certifications</h3>
+        <div class="it"><b>Meta Certified Digital Marketing Associate</b><span>Blueprint, Meta</span><i>Jun 2024</i></div>
+        <div class="it"><b>Performance Creative Strategy</b><span>Dara Denney</span></div>
+        <div class="it"><b>Targeted Advertising / PPC</b><span>Lemon School</span><i>Jan 2023</i></div>
+      </div>
+      <div>
+        <h3>Languages</h3>
+        <div class="it lang"><b>Ukrainian</b><span>Native</span></div>
+        <div class="it lang"><b>English</b><span>Full professional</span></div>
+        <div class="it lang"><b>Spanish</b><span>Limited working</span></div>
+        <div class="it lang"><b>German</b><span>Elementary</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="head">
+      <img src="costa-sidorov.jpg" width="128" height="128" alt="Costa Sidorov" loading="lazy">
+      <div>
+        <h2>Looking for a UA manager who bids to LTV, not to installs?</h2>
+        <div class="sub">Open to remote roles in US and EU time zones. Fastest on Telegram.</div>
+      </div>
+    </div>
+    <div class="links">
+      <a href="https://t.me/carlm_ont" target="_blank" rel="noopener"><span>Telegram</span><b>@carlm_ont</b></a>
+      <a href="mailto:citizel3@gmail.com"><span>Email</span><b>citizel3@gmail.com</b></a>
+      <a href="https://www.linkedin.com/in/kanstantsin-sidarovich/" target="_blank" rel="noopener"><span>LinkedIn</span><b>kanstantsin-sidarovich</b></a>
+      <a href="Costa_Sidorov_UA_Manager_v6.pdf" download><span>CV</span><b>Download PDF</b></a>
+    </div>
+  </div>
+</section>
+<div class="foot"><div class="wrap">Companies under NDA are not named.</div></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+if (window.gsap) {
+gsap.registerPlugin(ScrollTrigger);
+const mm = gsap.matchMedia();
+const reduce = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
+const roles = gsap.utils.toArray(".role");
+const idx = gsap.utils.toArray(".p-index li");
+const pYears = document.getElementById("pYears"), pBudget = document.getElementById("pBudget");
+let current = 0;
+
+function setActive(i){
+  if (i === current) return;
+  current = i;
+  idx.forEach((li, j) => li.classList.toggle("on", j === i));
+  if (reduce()) { pYears.textContent = roles[i].dataset.years; pBudget.innerHTML = roles[i].dataset.budget; return; }
+  gsap.to([pYears, pBudget], {y: -12, opacity: 0, duration: .2, ease: "power2.in", overwrite: true, onComplete(){
+    pYears.textContent = roles[i].dataset.years;
+    pBudget.innerHTML = roles[i].dataset.budget;
+    gsap.fromTo([pYears, pBudget], {y: 14, opacity: 0}, {y: 0, opacity: 1, duration: .45, stagger: .05, ease: "expo.out"});
+  }});
+}
+// The panel follows whichever role is on the reading line
+roles.forEach((r, i) => ScrollTrigger.create({trigger: r, start: "top 55%", end: "bottom 55%", onToggle: s => s.isActive && setActive(i)}));
+// Opening a details block changes page height, so triggers are re-measured
+document.querySelectorAll("details").forEach(d => d.addEventListener("toggle", () => ScrollTrigger.refresh()));
+
+function countUp(el){
+  const to = parseFloat(el.dataset.to); const o = {v: 0};
+  el.textContent = "0";
+  gsap.to(o, {v: to, duration: 1.4, ease: "power3.out", onUpdate(){ el.textContent = Math.round(o.v); }});
+}
+
+mm.add("(prefers-reduced-motion: no-preference)", () => {
+  // Hero: headline, the spend line draws and a dot climbs to $10M+, then the top numbers count up
+  const path = document.getElementById("spend");
+  const len = path.getTotalLength();
+  const runner = document.querySelector(".runner");
+  const prog = {p: 0};
+  runner.setAttribute("cx", 30); runner.setAttribute("cy", 160);
+  gsap.set(path, {strokeDasharray: len, strokeDashoffset: len});
+  gsap.timeline({defaults: {ease: "expo.out"}})
+    .from(".hero h1 .ln > span", {yPercent: 110, duration: 1.1, stagger: .12})
+    .from(".hero .fade", {y: 24, opacity: 0, duration: .9, stagger: .1}, "-=.75")
+    .from(".strip .s", {y: 18, opacity: 0, duration: .8, stagger: .07}, "-=.7")
+    .add(() => document.querySelectorAll(".strip .count").forEach(countUp), "<")
+    .from(".area", {opacity: 0, duration: 1.2}, "-=.4")
+    .to(path, {strokeDashoffset: 0, duration: 1.8, ease: "power2.inOut"}, "<")
+    .to(prog, {p: 1, duration: 1.8, ease: "power2.inOut", onUpdate(){
+      const pt = path.getPointAtLength(prog.p * len);
+      runner.setAttribute("cx", pt.x); runner.setAttribute("cy", pt.y);
+    }}, "<")
+    .from(".viz .pop", {opacity: 0, scale: .6, transformOrigin: "50% 50%", duration: .5, stagger: .18}, "-=1.4");
+
+  roles.forEach(r => {
+    gsap.from(r.children, {y: 34, opacity: 0, duration: .9, stagger: .06, ease: "expo.out", scrollTrigger: {trigger: r, start: "top 80%"}});
+  });
+  // Role charts grow when they come into view
+  gsap.utils.toArray(".role .chart").forEach(c => {
+    gsap.from(c.querySelectorAll(".grow"), {scaleY: 0, transformOrigin: "50% 100%", duration: 1.1, stagger: .15, ease: "expo.out",
+      scrollTrigger: {trigger: c, start: "top 82%"}});
+  });
+  gsap.from(".grp, .bg-grid > div", {y: 26, opacity: 0, duration: .9, stagger: .07, ease: "expo.out", scrollTrigger: {trigger: ".kit", start: "top 75%"}});
+  gsap.from(".contact .head, .links a", {y: 26, opacity: 0, duration: .9, stagger: .08, ease: "expo.out", scrollTrigger: {trigger: ".contact", start: "top 80%"}});
+});
+}
+</script>
+</body>
+</html>
